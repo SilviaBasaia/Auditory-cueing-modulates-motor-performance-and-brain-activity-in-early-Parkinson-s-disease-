@@ -1,0 +1,25 @@
+
+matlabbatch{1}.spm.tools.snpm.des.TwoSampT.DesignName = '2 Groups: Two Sample T test; 1 scan per subject';
+matlabbatch{1}.spm.tools.snpm.des.TwoSampT.DesignFile = 'snpm_bch_ui_TwoSampT';
+matlabbatch{1}.spm.tools.snpm.des.TwoSampT.dir = '<UNDEFINED>'; %specify directory where output will be saved
+matlabbatch{1}.spm.tools.snpm.des.TwoSampT.scans1 = '<UNDEFINED>'; %select images from Group1
+matlabbatch{1}.spm.tools.snpm.des.TwoSampT.scans2 = '<UNDEFINED>'; %select images from Group2
+matlabbatch{1}.spm.tools.snpm.des.TwoSampT.cov.c = '<UNDEFINED>'; %insert covariate values
+matlabbatch{1}.spm.tools.snpm.des.TwoSampT.cov.cname = '<UNDEFINED>'; %specify covariate name
+matlabbatch{1}.spm.tools.snpm.des.TwoSampT.nPerm = '<UNDEFINED>'; %specify number of permutations
+matlabbatch{1}.spm.tools.snpm.des.TwoSampT.vFWHM = [0 0 0];
+matlabbatch{1}.spm.tools.snpm.des.TwoSampT.bVolm = 1;
+matlabbatch{1}.spm.tools.snpm.des.TwoSampT.ST.ST_later = -1;
+matlabbatch{1}.spm.tools.snpm.des.TwoSampT.masking.tm.tm_none = 1;
+matlabbatch{1}.spm.tools.snpm.des.TwoSampT.masking.im = 1;
+matlabbatch{1}.spm.tools.snpm.des.TwoSampT.masking.em = '<UNDEFINED>'; %specify mask to be applied to analysis
+matlabbatch{1}.spm.tools.snpm.des.TwoSampT.globalc.g_omit = 1;
+matlabbatch{1}.spm.tools.snpm.des.TwoSampT.globalm.gmsca.gmsca_no = 1;
+matlabbatch{1}.spm.tools.snpm.des.TwoSampT.globalm.glonorm = 1;
+matlabbatch{2}.spm.tools.snpm.cp.snpmcfg(1) = cfg_dep('2 Groups: Two Sample T test; 1 scan per subject: SnPMcfg.mat configuration file', substruct('.','val', '{}',{1}, '.','val', '{}',{1}, '.','val', '{}',{1}, '.','val', '{}',{1}, '.','val', '{}',{1}), substruct('.','SnPMcfg'));
+matlabbatch{3}.spm.tools.snpm.inference.SnPMmat(1) = cfg_dep('Compute: SnPM.mat results file', substruct('.','val', '{}',{2}, '.','val', '{}',{1}, '.','val', '{}',{1}, '.','val', '{}',{1}), substruct('.','SnPM'));
+matlabbatch{3}.spm.tools.snpm.inference.Thr.Clus.ClusSize.CFth = '<UNDEFINED>'; %specify p value used to define clusters
+matlabbatch{3}.spm.tools.snpm.inference.Thr.Clus.ClusSize.ClusSig.Cth = '<UNDEFINED>'; %specify a cluster size threshold
+matlabbatch{3}.spm.tools.snpm.inference.Tsign = '<UNDEFINED>'; %select the direction of the effect to display
+matlabbatch{3}.spm.tools.snpm.inference.WriteFiltImg.name = '<UNDEFINED>'; %specify the name of the image output with results
+matlabbatch{3}.spm.tools.snpm.inference.Report = 'MIPtable';

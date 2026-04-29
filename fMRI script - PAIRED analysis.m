@@ -1,0 +1,22 @@
+
+matlabbatch{1}.spm.tools.snpm.des.PairT.DesignName = 'MultiSub: Paired T test; 2 conditions, 1 scan per condition';
+matlabbatch{1}.spm.tools.snpm.des.PairT.DesignFile = 'snpm_bch_ui_PairT';
+matlabbatch{1}.spm.tools.snpm.des.PairT.dir = '<UNDEFINED>'; %specify directory where output will be saved
+matlabbatch{1}.spm.tools.snpm.des.PairT.fsubject.scans = '<UNDEFINED>'; %select two scans for each subject (paired data)
+matlabbatch{1}.spm.tools.snpm.des.PairT.fsubject.scindex = [1 2];
+matlabbatch{1}.spm.tools.snpm.des.PairT.nPerm = '<UNDEFINED>'; %specify number of permutations
+matlabbatch{1}.spm.tools.snpm.des.PairT.vFWHM = [0 0 0];
+matlabbatch{1}.spm.tools.snpm.des.PairT.bVolm = 1;
+matlabbatch{1}.spm.tools.snpm.des.PairT.ST.ST_none = 0;
+matlabbatch{1}.spm.tools.snpm.des.PairT.masking.tm.tm_none = 1;
+matlabbatch{1}.spm.tools.snpm.des.PairT.masking.im = 1;
+matlabbatch{1}.spm.tools.snpm.des.PairT.masking.em = '<UNDEFINED>'; %specify mask to be applied to analysis
+matlabbatch{1}.spm.tools.snpm.des.PairT.globalc.g_omit = 1;
+matlabbatch{1}.spm.tools.snpm.des.PairT.globalm.gmsca.gmsca_no = 1;
+matlabbatch{1}.spm.tools.snpm.des.PairT.globalm.glonorm = 1;
+matlabbatch{2}.spm.tools.snpm.cp.snpmcfg(1) = cfg_dep('MultiSub: Paired T test; 2 conditions, 1 scan per condition: SnPMcfg.mat configuration file', substruct('.','val', '{}',{1}, '.','val', '{}',{1}, '.','val', '{}',{1}, '.','val', '{}',{1}, '.','val', '{}',{1}), substruct('.','SnPMcfg'));
+matlabbatch{3}.spm.tools.snpm.inference.SnPMmat(1) = cfg_dep('Compute: SnPM.mat results file', substruct('.','val', '{}',{2}, '.','val', '{}',{1}, '.','val', '{}',{1}, '.','val', '{}',{1}), substruct('.','SnPM'));
+matlabbatch{3}.spm.tools.snpm.inference.Thr.Vox.VoxSig.Pth = '<UNDEFINED>'; %specify p value used to define clusters
+matlabbatch{3}.spm.tools.snpm.inference.Tsign = '<UNDEFINED>'; %select the direction of the effect to display
+matlabbatch{3}.spm.tools.snpm.inference.WriteFiltImg.name = '<UNDEFINED>'; %specify the name of the image output with results
+matlabbatch{3}.spm.tools.snpm.inference.Report = 'MIPtable';
